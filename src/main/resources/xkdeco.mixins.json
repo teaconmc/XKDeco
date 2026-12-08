@@ -12,6 +12,7 @@
 		"rei.DefaultCraftingDisplayMixin"
 	],
 	"client": [
+		"client.ClientItemInfoLoaderMixin",
 		"client.MinecraftMixin"
 	],
 	"injectors": {
