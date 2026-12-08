@@ -3,7 +3,7 @@ plugins {
     id 'eclipse'
     id 'idea'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.141'
+    id 'net.neoforged.moddev' version '2.0.150'
     id "me.modmuss50.mod-publish-plugin" version "2.+"
 }
 
@@ -220,14 +220,14 @@ dependencies {
     implementation "me.shedaniel:RoughlyEnoughItems-neoforge:${rei_version}"
     compileOnly "me.shedaniel:REIPluginCompatibilities-forge-annotations:12.0.93"
     // -- Jade: https://modrinth.com/mod/jade/versions
-    implementation "maven.modrinth:jade:26.1.11+neoforge"
+    implementation "maven.modrinth:jade:26.1.12+neoforge"
     // -- DebugUtils / ModernFix / FerriteCore
     implementation "maven.modrinth:debugutils:26.1.2-1.0.9-neoforge"
-    implementation "maven.modrinth:modernfix:5.27.22+mc26.1.2"
+    implementation "maven.modrinth:modernfix:5.27.27+mc26.1.2"
     implementation "maven.modrinth:ferrite-core:9.0.0-neoforge"
 
     // https://modrinth.com/mod/polytone/versions
-    implementation "maven.modrinth:polytone:x0yjEtvl"
+    implementation "maven.modrinth:polytone:26.1.2-6.9.4"
 }
 
 def mergeXKDecoLangFiles = {
