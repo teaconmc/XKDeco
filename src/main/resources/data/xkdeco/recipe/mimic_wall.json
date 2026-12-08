@@ -9,7 +9,5 @@
 			]
 		}
 	],
-	"another": {
-		"item": "glass_pane"
-	}
+	"another": "minecraft:glass_pane"
 }
