@@ -392,3 +392,7 @@ publishMods {
         optional("polytone")
     }
 }
+
+tasks.named('publishModrinth') {
+    mustRunAfter(tasks.matching { it.name == 'publishCurseforge' })
+}
